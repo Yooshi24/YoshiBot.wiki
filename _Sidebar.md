@@ -1,3 +1,3 @@
-- 1
+- [Home](https://github.com/Yooshi24/YoshiBot/wiki)
 - 2
 - 3
