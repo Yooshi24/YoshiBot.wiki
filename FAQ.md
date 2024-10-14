@@ -1,5 +1,8 @@
 # Frequently asked questions
 
+### What is YoshiBot?
+YoshiBot is an application for Discord also known as a bot. With YoshiBot you can lift your server to new heights.
+
 ### How do I invite YoshiBot to my server?
 You can invite YoshiBot by clicking here and invite it to your server.
 
